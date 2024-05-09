@@ -34,3 +34,7 @@ SBatch [filenamme].run
 ``
 
 ``squeue`` # to see if its running
+
+* then we changed our sam files to bam files and each bam files gets a bai which is an index, which helps with the next step...
+
+* next we want to 'pile up' all the reads from each individual and we will end with a VCF file which we can use in R
