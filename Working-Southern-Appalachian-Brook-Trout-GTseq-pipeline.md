@@ -3,4 +3,5 @@
 *make slurm script for aligning
 
 ''' 
-sfljkdlfd '''
+sfljkdlfd 
+'''
