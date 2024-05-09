@@ -5,7 +5,7 @@
 3. index reference sequences using *BWA*
 
 ``
-module load BWA/0.7.17-GCCcore-11.3.0 #load BWA to index file
+module load BWA/0.7.17-GCCcore-11.3.0`` #load BWA to index file
 bwa index half_references.fasta #run command
 ``
 
