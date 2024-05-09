@@ -25,4 +25,15 @@ simple code for 1 file
 ``
 bowtie2 -p 32 -x refhalf -U fastqs/initialSfoVARI24G_0001.fastq -S SamsO/Sf0001.sam
 ``
+* we wrote an Slurm file with a loop to align all the references to our reads
+*make sure you are in the directory where you want to execute the commands
+*I nanoed in the slurm file by 
+``
+nano [slurm file name].run
+``
+*Then tell rocky to run the command with Sbatch
+``
+SBatch [filenamme].run
+``
 
+``squeue`` # to see if its running
