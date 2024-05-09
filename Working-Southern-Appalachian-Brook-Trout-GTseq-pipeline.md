@@ -6,7 +6,6 @@
 
 ``
 module load BWA/0.7.17-GCCcore-11.3.0 #load BWA to index file
-
 bwa index half_references.fasta #run command
 ``
 
@@ -14,8 +13,6 @@ Output will yeild several files in the folder
 
 ``
 module load Bowtie2/2.4.5-GCC-11.3.0 #load bowtie2 to build reference file
-
-
 bowtie2-build half_references.fasta refhalf #run command and rename the output file
 ``
 # aligning to reference 
@@ -26,8 +23,8 @@ simple code for 1 file
 bowtie2 -p 32 -x refhalf -U fastqs/initialSfoVARI24G_0001.fastq -S SamsO/Sf0001.sam
 ``
 * we wrote an Slurm file with a loop to align all the references to our reads
-*make sure you are in the directory where you want to execute the commands
-*I nanoed in the slurm file by 
+* make sure you are in the directory where you want to execute the commands
+* I nanoed in the slurm file by 
 ``
 nano [slurm file name].run
 ``
