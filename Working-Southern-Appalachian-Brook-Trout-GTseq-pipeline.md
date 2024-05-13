@@ -1,6 +1,7 @@
 # Reference file
 1.  Go to the directory you would like to work in, on the super computer. Locate your reference file or scp it to this directory from your home computer
     * To move use the scp command:
+
  ``
 scp "C:/Users/BeccaJo/[Inserte home file location]"[rsmit267@rocky.nimbios.org:GT_seq/]
 ``
