@@ -1,6 +1,6 @@
 # Reference file
 1.  Go to the directory you would like to work in, on the super computer. Locate your reference file or scp it to this directory from your home computer
-     * To move use the scp command: ``scp "C:/Users/BeccaJo/[Inserte home file location]" [rsmit267@rocky.nimbios.org:GT_seq/]``
+     * To move use the scp command: ``scp "C:/Users/BeccaJo/[Inserte home file location"][rsmit267@rocky.nimbios.org:GT_seq/]``
      * For PC- you need the "" around the file you are moving, then a : inbetween the supercomputer and pathway to where you want it stored
 2. change .txt file of references to .fasta
 3. index reference sequences using *BWA*
