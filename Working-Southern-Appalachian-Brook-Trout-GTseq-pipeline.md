@@ -14,13 +14,15 @@ scp "C:/Users/BeccaJo/[Inserte home file location]"[rsmit267@rocky.nimbios.org:G
 module load BWA/0.7.17-GCCcore-11.3.0`` #load BWA to index file
 ``
 
-Run index comman
+Run index command
+
 ``bwa index [reference fasta file] 
 
 ``
 
 Output will yeild several files in the folder
  #load bowtie2 to build reference file
+
 ``
 module load Bowtie2/2.4.5-GCC-11.3.0
 
