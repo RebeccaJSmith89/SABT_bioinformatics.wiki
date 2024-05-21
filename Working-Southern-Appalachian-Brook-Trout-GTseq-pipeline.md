@@ -14,14 +14,21 @@ scp "C:/Users/BeccaJo/[Inserte home file location]"[rsmit267@rocky.nimbios.org:G
 module load BWA/0.7.17-GCCcore-11.3.0`` #load BWA to index file
 ``
 
-``bwa index half_references.fasta #run command
+Run index comman
+``bwa index [reference fasta file] 
+
 ``
 
 Output will yeild several files in the folder
+ #load bowtie2 to build reference file
+``
+module load Bowtie2/2.4.5-GCC-11.3.0
 
 ``
-module load Bowtie2/2.4.5-GCC-11.3.0 #load bowtie2 to build reference file
-bowtie2-build half_references.fasta refhalf #run command and rename the output file
+
+#build command to build reference file / prepare for alignment
+``bowtie2-build [reference fasta file] [output name]
+
 ``
 # aligning to reference 
 
