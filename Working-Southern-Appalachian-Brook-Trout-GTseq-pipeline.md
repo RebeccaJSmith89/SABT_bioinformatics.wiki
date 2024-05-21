@@ -16,9 +16,10 @@ module load BWA/0.7.17-GCCcore-11.3.0`` #load BWA to index file
 
 Run index command
 
-``bwa index [reference fasta file] 
-
 ``
+bwa index [reference fasta file] 
+``
+
 
 Output will yeild several files in the folder
  #load bowtie2 to build reference file
