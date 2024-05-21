@@ -26,14 +26,12 @@ Output will yeild several files in the folder
 
 ``
 module load Bowtie2/2.4.5-GCC-11.3.0
-
 ``
 
 #build command to build reference file / prepare for alignment
 
 ``
 bowtie2-build [reference fasta file] [output name]
-
 ``
 # aligning to reference 
 
