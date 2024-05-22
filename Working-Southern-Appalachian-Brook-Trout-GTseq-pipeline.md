@@ -17,8 +17,7 @@ module load BWA/0.7.17-GCCcore-11.3.0`` #load BWA to index file
 Run index command
 
 ``
-bwa index [reference fasta file] `` # Output will yeild several files in the folder
-
+bwa index [reference fasta file] `` # Output will yeild several files in the folder; we will use this later for pile up 
 
 load bowtie2 to build reference file
 
@@ -38,7 +37,7 @@ simple code for 1 file
 ``
 bowtie2 -p 32 -x refhalf -U fastqs/initialSfoVARI24G_0001.fastq -S SamsO/Sf0001.sam
 ``
-* we wrote an Slurm file with a loop to align all the references to our reads
+* we wrote an Slurm file with a **loop **to align all the references to our reads
 * make sure you are in the directory where you want to execute the commands
 * I nanoed in the slurm file by 
 ``
@@ -51,6 +50,8 @@ SBatch [filenamme].run
 
 ``squeue`` # to see if its running
 
-* then we changed our sam files to bam files and each bam files gets a bai which is an index, which helps with the next step...
+* then we changed our sam files to bam files and each bam files gets a bai which is an index [need output for next step?]
+* Use slurm script Bam sort and run loop on all
+* or use bamsam.run nano script- shouldnt need to change any file names
 
 * next we want to 'pile up' all the reads from each individual and we will end with a VCF file which we can use in R
