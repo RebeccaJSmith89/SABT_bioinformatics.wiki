@@ -54,4 +54,8 @@ SBatch [filenamme].run
 * Use slurm script Bam sort and run loop on all
 * or use bamsam.run nano script- shouldnt need to change any file names
 
+* To combine first plate with new plates / sequences we want to combine reads in this Pileup stage:
+-a folder with .bam & .bai
+-then move onto pileup script
+
 * next we want to 'pile up' all the reads from each individual and we will end with a VCF file which we can use in R
