@@ -1,0 +1,1 @@
+This document begins with a vcf file and proceeds through quality control, first eliminating the first batch owing to evident batch effects in the preliminary anaylsis
